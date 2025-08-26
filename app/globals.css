@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00a5cf;
+  --color-secondary: #9fffcb;
+  --color-tertiary: #9fffcb;
+  --color-light: #f9f9f9;
+  --color-dark: #004e64;
+  --font-primary: "Nunito";
+  --font-secondary: "Mulish";
+  --font-title: "Merienda";
+  --font-hero: "Merienda";
+}
+
+#root {
+  min-height: 100dvh;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: white;
+  color: var(--color-dark);
+  font-family: var(--font-primary);
+}
