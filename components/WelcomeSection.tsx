@@ -17,7 +17,7 @@ const WelcomeSection = () => {
               className="h-[300px] md:h-[400px] w-full md:w-[600px] absolute bottom-0 rounded-lg shadow-lg shadow-dark/50 overflow-hidden"
             >
               <Image
-                src={"/hotel.png"}
+                src={"/hotel-1.webp"}
                 alt="Historia del Hotel Elegante"
                 fill
                 className="object-cover"
@@ -33,7 +33,7 @@ const WelcomeSection = () => {
               className="absolute h-[250px] md:h-[300px] md:-bottom-16 md:-left-12 -bottom-5 ring-[10px] ring-light w-[300px]"
             >
               <Image
-                src="/hotel-2.png"
+                src="/hotel-2.webp"
                 alt="Historia del Hotel Elegante"
                 fill
                 className="object-cover"

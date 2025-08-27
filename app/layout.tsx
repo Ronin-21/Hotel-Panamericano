@@ -1,26 +1,8 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import type { Metadata } from "next";
-import {
-  Cinzel,
-  Great_Vibes,
-  Karla,
-  Martel,
-  Merienda,
-  Mulish,
-  Nunito,
-  Playfair_Display,
-} from "next/font/google";
-import localFont from "next/font/local";
+import { Merienda, Mulish, Nunito } from "next/font/google";
 import "./globals.css";
-
-/* const arsenica = localFont({
-  src: "../public/Arsenica-Medium.woff2",
-  variable: "--font-arsenica",
-  weight: "500",
-  display: "swap",
-  preload: true,
-}); */
 
 const mulish = Mulish({
   variable: "--font-mulish",
@@ -37,13 +19,6 @@ const nunito = Nunito({
   display: "swap",
 });
 
-const cinzel = Cinzel({
-  variable: "--font-cinzel",
-  weight: ["400", "600", "700"],
-  subsets: ["latin", "latin-ext"],
-  display: "swap",
-});
-
 const merienda = Merienda({
   variable: "--font-merienda",
   weight: ["400", "600", "700"],
@@ -52,16 +27,16 @@ const merienda = Merienda({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.grandhotelprincipado.com"),
+  metadataBase: new URL("https://www.grandhotelpanamericano.com"),
   title: {
-    default: "Grand Hotel Principado | Hotel 4 Estrellas en Termas",
-    template: "%s | Grand Hotel Principado",
+    default: "Grand Hotel Panamericano | Hotel 4 Estrellas en Termas",
+    template: "%s | Grand Hotel Panamericano",
   },
   description:
-    "Grand Hotel Principado, un hotel 4 estrellas en Termas, ideal para disfrutar de confort y elegancia. Habitaciones modernas, restaurante gourmet, spa y ubicación privilegiada cerca de los principales atractivos. Reserva online y viví una estadía inolvidable.",
+    "Grand Hotel panamericano, un hotel 4 estrellas en Termas, ideal para disfrutar de confort y elegancia. Habitaciones modernas, restaurante gourmet, spa y ubicación privilegiada cerca de los principales atractivos. Reserva online y viví una estadía inolvidable.",
   keywords: [
     "hotel en Termas",
-    "Grand Hotel Principado",
+    "Grand Hotel Panamericano",
     "hotel 4 estrellas",
     "habitaciones de lujo",
     "reserva de hotel",
@@ -81,35 +56,35 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://www.grandhotelprincipado.com",
-    title: "Grand Hotel Principado | Hotel 4 Estrellas en Termas",
+    url: "https://www.grandhotelpanamericano.com",
+    title: "Grand Hotel panamericano | Hotel 4 Estrellas en Termas",
     description:
-      "Descubre el Grand Hotel Principado en Termas. Habitaciones elegantes, spa, restaurante gourmet y la mejor ubicación para tu estadía.",
-    siteName: "Grand Hotel Principado",
+      "Descubre el Grand Hotel panamericano en Termas. Habitaciones elegantes, spa, restaurante gourmet y la mejor ubicación para tu estadía.",
+    siteName: "Grand Hotel Panamericano",
     images: [
       {
         url: "/portada.webp",
         width: 1200,
         height: 630,
-        alt: "Grand Hotel Principado - Fachada y entrada principal",
+        alt: "Grand Hotel Panamericano - Fachada y entrada principal",
         type: "image/webp",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Grand Hotel Principado | Hotel 4 Estrellas en Termas",
+    title: "Grand Hotel Panamericano | Hotel 4 Estrellas en Termas",
     description:
-      "Elegancia, confort y ubicación privilegiada en Termas. Reservá ahora tu estadía en el Grand Hotel Principado.",
+      "Elegancia, confort y ubicación privilegiada en Termas. Reservá ahora tu estadía en el Grand Hotel Panamericano.",
     images: ["/portada.webp"],
   },
   alternates: {
-    canonical: "https://www.grandhotelprincipado.com",
+    canonical: "https://www.grandhotelpanamericano.com",
   },
   authors: [
     {
-      name: "Grand Hotel Principado",
-      url: "https://www.grandhotelprincipado.com",
+      name: "Grand Hotel Panamericano",
+      url: "https://www.grandhotelpanamericano.com",
     },
     {
       name: "Abel Acuña – Freelancer Frontend",
@@ -126,7 +101,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body
-        className={`${mulish.variable} ${merienda.variable} ${nunito.variable} ${cinzel.variable} antialiased min-h-screen bg-white overflow-x-hidden`}
+        className={`${mulish.variable} ${merienda.variable} ${nunito.variable} antialiased min-h-screen bg-white overflow-x-hidden`}
       >
         <Navbar />
         {children}

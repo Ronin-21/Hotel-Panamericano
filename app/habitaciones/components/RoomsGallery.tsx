@@ -31,7 +31,7 @@ const tabs: Tab[] = [
 const rooms: Record<RoomKey, any[]> = {
   doble: [
     {
-      image: "/room-6.webp",
+      image: "/room-1.webp",
       estandar: {
         label: "Estándar",
         description:
@@ -50,7 +50,7 @@ const rooms: Record<RoomKey, any[]> = {
   ],
   matrimonial: [
     {
-      image: "/room-2.webp",
+      image: "/room-11.webp",
       estandar: {
         label: "Estándar",
         description:
@@ -69,7 +69,7 @@ const rooms: Record<RoomKey, any[]> = {
   ],
   triple: [
     {
-      image: "/room-11.webp",
+      image: "/room-4.webp",
       estandar: {
         label: "Estándar",
         description:
@@ -88,7 +88,7 @@ const rooms: Record<RoomKey, any[]> = {
   ],
   cuadruple: [
     {
-      image: "/room-1.webp",
+      image: "/room-3.webp",
       estandar: {
         label: "Estándar",
         description:

@@ -7,7 +7,7 @@ export default function AboutPage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <PagesHero bgUrl="/outside.png" />
+      <PagesHero bgUrl="/lobby-4.webp" />
 
       {/* History Section */}
       <HistorySection />

@@ -19,7 +19,7 @@ const ServicesSection = () => {
             className="order-2 h-[400px] lg:h-[500px]"
           >
             <Image
-              src="/resto.png"
+              src="/resto-8.webp"
               alt="Historia del Hotel Elegante"
               width={500}
               height={600}
@@ -56,7 +56,7 @@ const ServicesSection = () => {
             className="order-2 h-[400px] lg:h-[500px]"
           >
             <Image
-              src="/pool-2.png"
+              src="/pool-3.webp"
               alt="Historia del Hotel Elegante"
               width={500}
               height={600}
@@ -94,7 +94,7 @@ const ServicesSection = () => {
             className="order-3 h-[400px] lg:h-[500px]"
           >
             <Image
-              src="/outside.png"
+              src="/pool-6.webp"
               alt="Historia del Hotel Elegante"
               width={500}
               height={600}

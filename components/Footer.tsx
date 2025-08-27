@@ -19,46 +19,51 @@ const navItems = [
 
 const Footer = () => {
   return (
-    <footer className="bg-dark text-white py-16">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 font-secondary">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+    <footer className="py-16 text-white bg-dark">
+      <div className="container px-4 mx-auto sm:px-6 lg:px-8 font-secondary">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* Logo & Social */}
           <div>
-            <Image src={"/logo.webp"} alt="logo" width={200} height={100} />
-            <p className="text-light my-5 italic">
+            <Image
+              src={"/logo-white.webp"}
+              alt="logo"
+              width={200}
+              height={100}
+            />
+            <p className="my-5 italic text-light">
               Relajate, disfrutá, repetí <br />
-              Escapate a Termas, viví el Principado!
+              Escapate a Termas, viví el Panamericano!
             </p>
             <div className="flex space-x-4">
               <Link
                 href="#"
-                className="text-light hover:text-secondary transition-colors"
+                className="transition-colors text-light hover:text-secondary"
               >
-                <Facebook className="h-6 w-6" />
+                <Facebook className="w-6 h-6" />
               </Link>
               <Link
                 href="#"
-                className="text-light hover:text-secondary transition-colors"
+                className="transition-colors text-light hover:text-secondary"
               >
-                <Instagram className="h-6 w-6" />
+                <Instagram className="w-6 h-6" />
               </Link>
               <Link
                 href="#"
-                className="text-light hover:text-secondary transition-colors"
+                className="transition-colors text-light hover:text-secondary"
               >
-                <Twitter className="h-6 w-6" />
+                <Twitter className="w-6 h-6" />
               </Link>
             </div>
           </div>
           {/* Nav Links */}
           <div>
-            <h4 className="text-xl font-semibold mb-4">Enlaces Rápidos</h4>
+            <h4 className="mb-4 text-xl font-semibold">Enlaces Rápidos</h4>
             <div className="flex flex-col items-start gap-2">
               {navItems.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="text-light hover:text-secondary transition-colors duration-200"
+                  className="transition-colors duration-200 text-light hover:text-secondary"
                 >
                   {item.label}
                 </Link>
@@ -67,7 +72,7 @@ const Footer = () => {
           </div>
           {/* Services */}
           <div>
-            <h4 className="text-xl font-semibold mb-4">Servicios</h4>
+            <h4 className="mb-4 text-xl font-semibold">Servicios</h4>
             <ul className="space-y-2 text-light">
               <li>Spa y Gimnasio</li>
               <li>Restaurante</li>
@@ -78,20 +83,20 @@ const Footer = () => {
           </div>
           {/* Contact */}
           <div>
-            <h4 className="text-xl font-semibold mb-4">Contacto</h4>
+            <h4 className="mb-4 text-xl font-semibold">Contacto</h4>
             <div className="space-y-3">
               <div className="flex items-center">
-                <MapPin className="h-5 w-5 text-secondary mr-3" />
+                <MapPin className="w-5 h-5 mr-3 text-secondary" />
                 <span className="text-light">
                   Av. Manuel Belgrano 345, Termas de Río Hondo
                 </span>
               </div>
               <div className="flex items-center">
-                <Phone className="h-5 w-5 text-secondary mr-3" />
+                <Phone className="w-5 h-5 mr-3 text-secondary" />
                 <span className="text-light">+54 9 (3858) 42-4147</span>
               </div>
               <div className="flex items-center">
-                <Mail className="h-5 w-5 text-secondary mr-3" />
+                <Mail className="w-5 h-5 mr-3 text-secondary" />
                 <span className="text-light">
                   ideasdelnortesrl@yahoo.com.ar
                 </span>
@@ -100,14 +105,14 @@ const Footer = () => {
           </div>
         </div>
         {/* Copyright */}
-        <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-          <p className="text-sm md:text-base text-white">
+        <div className="pt-8 mt-12 text-center border-t border-gray-800">
+          <p className="text-sm text-white md:text-base">
             © 2025 Hotel City · Todos los derechos reservados · Sitio
             desarrollado por
             <Link
               href={"https://ronin-webdesign.vercel.app/"}
               target="_blank"
-              className="text-secondary hover:font-semibold transition-all duration-100"
+              className="transition-all duration-100 text-secondary hover:font-semibold"
             >
               {" "}
               Ronin WebDesign{" "}
@@ -116,7 +121,7 @@ const Footer = () => {
             <Link
               href={"https://www.aldereteinformatica.com.ar"}
               target="_blank"
-              className="text-secondary hover:font-semibold transition-all duration-100"
+              className="transition-all duration-100 text-secondary hover:font-semibold"
             >
               {" "}
               Alderete Informática

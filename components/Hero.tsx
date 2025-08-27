@@ -9,7 +9,7 @@ const Hero = () => {
     >
       {/* Imagen de fondo optimizada */}
       <Image
-        src="/lobby.png"
+        src="/lobby-1.webp"
         alt="Vista exterior del Grand Hotel Principado"
         fill
         priority

@@ -4,16 +4,16 @@ import RoomsGallery from "./components/RoomsGallery";
 const RoomsPage = () => {
   return (
     <div className="flex flex-col">
-      <PagesHero bgUrl="/room-2.png" />
-      <section className="md:pb-40 pb-20 pt-20 w-full bg-light">
-        <div className="md:mb-20 mb-10 gap-5 text-center flex flex-col items-center px-4 md:px-0">
+      <PagesHero bgUrl="/room-5.webp" />
+      <section className="w-full pt-20 pb-20 md:pb-40 bg-light">
+        <div className="flex flex-col items-center gap-5 px-4 mb-10 text-center md:mb-20 md:px-0">
           <h2 className="text-5xl md:text-6xl font-title">
             Nuestras Habitaciones
           </h2>
-          <h4 className="md:text-xl text-lg font-semibold text-primary font-secondary">
+          <h4 className="text-lg font-semibold md:text-xl text-primary font-secondary">
             Confort y estilo para cada huésped
           </h4>
-          <p className="md:text-lg text-dark/60 max-w-3xl mt-5">
+          <p className="max-w-3xl mt-5 md:text-lg text-dark/60">
             Descubrí habitaciones diseñadas para brindar descanso y bienestar.
             Desde opciones estándar hasta superiores, cada espacio combina
             comodidad, tranquilidad y detalles pensados para que tu estadía en

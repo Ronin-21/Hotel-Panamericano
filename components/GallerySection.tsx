@@ -3,10 +3,10 @@ import MyButton from "./MyButton";
 import FadeComponent from "./animations/FadeComponent";
 
 const images = [
-  { src: "/room.png", alt: "Habitaciones" },
-  { src: "/lobby-2.png", alt: "Sala principal" },
+  { src: "/room-1.webp", alt: "Habitaciones" },
+  { src: "/lobby-2.webp", alt: "Sala principal" },
   {
-    src: "/resto-2.png",
+    src: "/resto-2.webp",
     alt: "Restaurante",
   },
 ];

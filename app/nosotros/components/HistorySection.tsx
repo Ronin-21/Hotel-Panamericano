@@ -15,7 +15,7 @@ const HistorySection = () => {
             </h4>
             <div className="space-y-6 leading-relaxed text-dark/60">
               <p>
-                El Hotel Principado nació con una visión clara: ofrecer a cada
+                El Hotel Panamericano nació con una visión clara: ofrecer a cada
                 viajero un espacio donde el confort se encuentre con la
                 tradición hospitalaria de Termas de Río Hondo. Desde nuestros
                 comienzos, hemos trabajado para ser mucho más que un hotel: un
@@ -34,11 +34,11 @@ const HistorySection = () => {
               <p>
                 Lo que nos distingue no es solo nuestra ubicación privilegiada
                 ni nuestras comodidades, sino la calidez con la que recibimos a
-                cada visitante. En el Hotel Principado entendemos que viajar es
-                crear recuerdos, y por eso cada detalle está diseñado para que
-                tu estadía sea única. Ya sea que vengas por descanso, turismo o
-                negocios, aquí encontrarás un lugar donde siempre querrás
-                volver.
+                cada visitante. En el Hotel Panamericano entendemos que viajar
+                es crear recuerdos, y por eso cada detalle está diseñado para
+                que tu estadía sea única. Ya sea que vengas por descanso,
+                turismo o negocios, aquí encontrarás un lugar donde siempre
+                querrás volver.
               </p>
             </div>
             <div className="grid grid-cols-3 gap-8 mt-8 text-center font-secondary">
@@ -71,7 +71,7 @@ const HistorySection = () => {
               triggerOnce={false}
             >
               <Image
-                src="/hotel.png"
+                src="/pool-8.webp"
                 alt="Historia del Hotel Elegante"
                 fill
                 className="object-cover"

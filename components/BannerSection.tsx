@@ -6,7 +6,7 @@ const BannerSection = () => {
     <div className="h-[600px] md:h-[500px] w-full relative">
       {/* Imagen optimizada con Next */}
       <Image
-        src="/outside.png"
+        src="/lobby-5.webp"
         alt="Vista exterior del hotel Ambassador"
         fill
         priority

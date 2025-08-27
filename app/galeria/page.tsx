@@ -5,16 +5,16 @@ export default function GalleryPage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <PagesHero bgUrl="/lobby-2.png" />
+      <PagesHero bgUrl="/lobby-6.webp" />
       {/* Gallery Section */}
-      <section className="pb-40 pt-20 px-4 md:px-6 bg-light">
+      <section className="px-4 pt-20 pb-40 md:px-6 bg-light">
         <div className="container mx-auto">
-          <div className="mb-20 gap-5 text-center flex flex-col items-center">
-            <h2 className="md:text-6xl text-5xl font-title">Nuestra Galería</h2>
-            <h4 className="md:text-xl text-lg font-semibold text-primary font-secondary">
+          <div className="flex flex-col items-center gap-5 mb-20 text-center">
+            <h2 className="text-5xl md:text-6xl font-title">Nuestra Galería</h2>
+            <h4 className="text-lg font-semibold md:text-xl text-primary font-secondary">
               Cada rincón cuenta su historia
             </h4>
-            <p className="md:text-lg text-dark/60 max-w-3xl mt-5">
+            <p className="max-w-3xl mt-5 md:text-lg text-dark/60">
               Sumergite en nuestra galería y recorré los espacios del Hotel
               Principado: habitaciones, piletas, restaurante y áreas de relax.
               Las fotos reflejan la calidez, elegancia y experiencias únicas que
