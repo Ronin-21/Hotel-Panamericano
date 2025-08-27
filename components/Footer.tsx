@@ -88,7 +88,7 @@ const Footer = () => {
               <div className="flex items-center">
                 <MapPin className="w-5 h-5 mr-3 text-secondary" />
                 <span className="text-light">
-                  Av. Manuel Belgrano 345, Termas de Río Hondo
+                  Juan Bautista Alberdi 341, Termas de Río Hondo
                 </span>
               </div>
               <div className="flex items-center">

@@ -27,7 +27,7 @@ const merienda = Merienda({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.grandhotelpanamericano.com"),
+  metadataBase: new URL("https://www.hotelpanamericanotermal.com"),
   title: {
     default: "Grand Hotel Panamericano | Hotel 4 Estrellas en Termas",
     template: "%s | Grand Hotel Panamericano",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: "https://www.grandhotelpanamericano.com",
+    url: "https://www.hotelpanamericanotermal.com",
     title: "Grand Hotel panamericano | Hotel 4 Estrellas en Termas",
     description:
       "Descubre el Grand Hotel panamericano en Termas. Habitaciones elegantes, spa, restaurante gourmet y la mejor ubicación para tu estadía.",
@@ -79,12 +79,12 @@ export const metadata: Metadata = {
     images: ["/portada.webp"],
   },
   alternates: {
-    canonical: "https://www.grandhotelpanamericano.com",
+    canonical: "https://www.hotelpanamericanotermal.com",
   },
   authors: [
     {
       name: "Grand Hotel Panamericano",
-      url: "https://www.grandhotelpanamericano.com",
+      url: "https://www.hotelpanamericanotermal.com",
     },
     {
       name: "Abel Acuña – Freelancer Frontend",
