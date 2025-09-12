@@ -9,7 +9,7 @@ const LocationSection = () => {
             Dónde Encontrarnos
           </h2>
           <p className="max-w-3xl mx-auto text-lg md:text-xl text-dark/60">
-            Ubicado en el corazón de Termas de Río Hondo, el Hotel Principado
+            Ubicado en el corazón de Termas de Río Hondo, el Hotel Panamericano
             combina comodidad y cercanía. Desde aquí podrás acceder fácilmente a
             las principales atracciones turísticas
           </p>
@@ -22,7 +22,7 @@ const LocationSection = () => {
                 Dirección
               </h3>
               <p className="text-lg text-dark/70">
-                Av. Manuel Belgrano 345
+                Juan Bautista Alberdi 341
                 <br />
                 Las Termas de Río Hondo
                 <br />
@@ -53,16 +53,6 @@ const LocationSection = () => {
                 </li>
               </ul>
             </div>
-
-            <div>
-              <h3 className="mb-4 text-2xl font-semibold text-dark font-secondary">
-                Transporte
-              </h3>
-              <p className="text-dark/70">
-                Servicio de traslado gratuito desde el aeropuerto.
-                Estacionamiento privado disponible para huéspedes.
-              </p>
-            </div>
           </div>
 
           <FadeComponent
@@ -79,7 +69,7 @@ const LocationSection = () => {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Ubicación Hotel Principado"
+              title="Ubicación Hotel Panamericano"
             />
           </FadeComponent>
         </div>

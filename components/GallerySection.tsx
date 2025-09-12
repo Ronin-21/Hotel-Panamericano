@@ -20,7 +20,7 @@ const GallerySection = () => {
             Nuestra Galería
           </h2>
           <p className="max-w-2xl mx-auto text-lg md:text-xl text-dark/60 font-secondary">
-            Descubrí la esencia del Hotel Principado en imágenes que reflejan
+            Descubrí la esencia del Hotel Panamericano en imágenes que reflejan
             confort, estilo y hospitalidad
           </p>
         </div>

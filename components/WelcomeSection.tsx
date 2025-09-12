@@ -56,7 +56,7 @@ const WelcomeSection = () => {
                 caracteriza, servicios de primer nivel y el inconfundible relax
                 de las aguas termales. Aquí comienza tu experiencia de confort y
                 bienestar. <br />
-                Desde hace años, el Hotel Principado es sinónimo de descanso y
+                Desde hace años, el Hotel Panamericano es sinónimo de descanso y
                 buena atención en la ciudad. Combinamos modernas instalaciones,
                 gastronomía regional y actividades para toda la familia, para
                 que tu estadía sea tan especial como la merecés. <br />
