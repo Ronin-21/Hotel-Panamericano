@@ -1,169 +1,82 @@
 import PagesHero from "@/components/PagesHero";
-import { Lightbulb, Target } from "lucide-react";
-import HistorySection from "./components/HistorySection";
-import FadeComponent from "@/components/animations/FadeComponent";
+import TestimonialSlider from "@/app/nosotros/components/TestimonialSlider";
+import Titles from "@/components/Titles";
+import WhatsappButton from "@/components/WhatsappButton";
+import Image from "next/image";
+import Link from "next/link";
 
 export default function AboutPage() {
   return (
-    <div className="flex flex-col">
-      {/* Hero Section */}
-      <PagesHero bgUrl="/lobby-4.webp" />
-
-      {/* History Section */}
-      <HistorySection />
-
-      {/* Values Section */}
-      <section className="px-4 my-20 bg-white md:my-40 md:px-6">
-        <div className="container mx-auto">
-          <h2 className="mb-12 text-5xl text-center md:text-6xl font-title">
-            Nuestros Valores
-          </h2>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-            <FadeComponent cascade={true} damping={0.2} direction="down">
-              {/* Card 1 */}
-              <div className="flex flex-col items-center text-center">
-                <div className="p-4 rounded-full bg-amber-100">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="w-8 h-8 text-primary"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M5 13l4 4L19 7"
-                    />
-                  </svg>
-                </div>
-                <h3 className="mt-4 text-2xl font-bold font-secondary">
-                  Respeto y Confianza
-                </h3>
-                <p className="mt-2 text-dark/60">
-                  Creemos en la importancia de crear vínculos duraderos con
-                  nuestros visitantes, basados en la transparencia y el cuidado
-                  constante.
-                </p>
-              </div>
-              {/* Card 2 */}
-              <div className="flex flex-col items-center text-center">
-                <div className="p-4 rounded-full bg-amber-100">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="w-8 h-8 text-primary"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"
-                    />
-                  </svg>
-                </div>
-                <h3 className="mt-4 text-2xl font-bold font-secondary">
-                  Hospitalidad con Calidez
-                </h3>
-                <p className="mt-2 text-dark/60">
-                  Recibimos a cada huésped como parte de nuestra familia, con
-                  cercanía y atención personalizada en cada detalle.
-                </p>
-              </div>
-              {/* Card 3 */}
-              <div className="flex flex-col items-center text-center">
-                <div className="p-4 rounded-full bg-amber-100">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="w-8 h-8 text-primary"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M13 10V3L4 14h7v7l9-11h-7z"
-                    />
-                  </svg>
-                </div>
-                <h3 className="mt-4 text-2xl font-bold font-secondary">
-                  Identidad Regional
-                </h3>
-                <p className="mt-2 text-dark/60">
-                  Resaltamos la esencia de Termas de Río Hondo, ofreciendo
-                  experiencias auténticas que reflejan la cultura y hospitalidad
-                  santiagueña.
-                </p>
-              </div>
-            </FadeComponent>
+    <main>
+      <PagesHero bgUrl="/pool-2.webp" />
+      <div className="container max-w-7xl w-full flex flex-col items-center gap-10 mx-auto my-20 pb-20 px-4">
+        {/* Intro */}
+        <div className="flex flex-col md:flex-row items-center justify-between w-full min-h-[600px] gap-10 md:gap-0 md:w-7xl">
+          <div className="flex flex-col gap-8 max-w-xl">
+            <Titles title="Panamericano Termal" subtitle="Nuestra Historia" />
+            <p className="text-dark md:mt-10 md:text-lg">
+              Desde nuestros orígenes en el corazón de Termas de Río Hondo,
+              fuimos testigos del crecimiento de esta ciudad como capital termal
+              de Argentina. Hoy, siendo parte del legado de Gattella Industria
+              Turística, nuestra misión sigue siendo ofrecer un lugar donde
+              tradición, descanso y bienestar se encuentren en cada detalle.
+              Aquí, tus sentidos se reconectan con la energía sanadora del agua,
+              mientras vivís la hospitalidad genuina de nuestra gente.
+            </p>
+          </div>
+          <div className="flex items-center justify-center md:w-1/2">
+            <Link
+              href={"https://gattellaindustriaturistica.com/"}
+              target="_blank"
+            >
+              <Image
+                src="/LogoGattella.png"
+                alt="Logo Gattella"
+                width={256}
+                height={256}
+                className="w-52 h-52 md:w-64 md:h-64 rounded-full shadow-lg shadow-primary/50 animate-bounce animate-infinite animate-duration-[5000ms] object-cover"
+              />
+            </Link>
           </div>
         </div>
-      </section>
-
-      {/* Mision & Vision Section */}
-      <section className="px-4 py-20 md:py-40 md:px-6 bg-light">
-        <div className="container flex flex-col items-center gap-10 mx-auto">
-          <h2 className="text-5xl text-center md:text-6xl font-title">
-            Compromiso y Futuro
-          </h2>
-          <p className="max-w-2xl text-center md:text-lg text-dark/70">
-            Trabajamos cada día para ofrecer un servicio de excelencia,
-            manteniendo la tradición de la hospitalidad santiagueña.
-          </p>
-          {/* Cards */}
-          <div className="flex flex-col items-center justify-center w-full mt-5 md:flex-row gap-14 md:mt-10">
-            {/* Card 1 */}
-            <FadeComponent
-              direction="left"
-              duration={1500}
-              delay={500}
-              triggerOnce={false}
-            >
-              <div className="flex gap-6 md:gap-10 flex-col items-center justify-start p-8 md:p-12 text-center bg-white rounded-lg md:h-[350px] h-full shadow-xl shadow-dark/30">
-                <div className="flex flex-col items-center gap-3">
-                  <Target className="size-12 text-primary" />
-                  <h3 className="text-3xl font-bold md:text-4xl font-secondary">
-                    Misión
-                  </h3>
-                </div>
-                <p className="max-w-xl leading-7 tracking-tight md:text-lg text-dark/75">
-                  Brindar a cada huésped una estadía placentera, donde el
-                  confort, la gastronomía regional y la atención personalizada
-                  se combinen para crear experiencias memorables en Termas de
-                  Río Hondo.
-                </p>
-              </div>
-            </FadeComponent>
-            {/* Card 2 */}
-            <FadeComponent
-              direction="right"
-              duration={1500}
-              delay={500}
-              triggerOnce={false}
-            >
-              <div className="flex gap-6 md:gap-10 flex-col items-center justify-start p-8 md:p-12 text-center bg-dark text-white rounded-lg md:h-[350px] h-full shadow-xl shadow-dark/30">
-                <div className="flex flex-col items-center gap-3">
-                  <Lightbulb className="size-12 text-secondary" />
-                  <h3 className="text-3xl font-bold md:text-4xl font-secondary">
-                    Visión
-                  </h3>
-                </div>
-                <p className="max-w-xl leading-7 tracking-tight md:text-lg">
-                  Consolidarnos como un referente en la hotelería de la región,
-                  reconocidos por nuestra excelencia en el servicio, nuestra
-                  conexión con la cultura local y la confianza de quienes nos
-                  eligen año tras año.
-                </p>
-              </div>
-            </FadeComponent>
-          </div>
+        {/* Imágenes */}
+        <div className="relative container mx-auto h-[500px] my-20 flex items-center justify-center">
+          <Image
+            src="/lobby-7.webp"
+            alt="Sobre Nosotros"
+            width={500}
+            height={300}
+            className="w-[350px] md:w-[500px] h-[350px] md:h-[400px] object-cover rounded-lg shadow-lg absolute md:top-60 md:left-10 md:-translate-y-1/2 -top-20 shadow-black/50 blur-[2px]"
+          />
+          <Image
+            src="/hotel-1.webp"
+            alt="Sobre Nosotros"
+            width={500}
+            height={300}
+            className="w-full md:w-[600px] md:h-full h-[400px] rounded-lg shadow-lg shadow-black/50 object-cover z-10"
+          />
+          <Image
+            src="/lobby-9.webp"
+            alt="Sobre Nosotros"
+            width={500}
+            height={300}
+            className="w-[350px] md:w-[500px] h-[350px] md:h-[400px] object-cover rounded-lg shadow-lg absolute bottom-0 md:top-60 md:right-10 md:-translate-y-1/2 shadow-black/50 blur-[2px]"
+          />
         </div>
-      </section>
-    </div>
+        {/* Testimonios */}
+        <Titles
+          subtitle="Nuestros Huéspedes Opinan"
+          title="Experiencias reales, momentos inolvidables"
+        />
+        <p className="max-w-2xl md:text-lg md:self-start md:mb-10">
+          Cada visita al Hotel Panamericano es única, pero todas comparten algo
+          en común: la calidez, el confort y el recuerdo de una estadía que vale
+          la pena repetir. Descubre lo que nuestros huéspedes tienen para
+          contar.
+        </p>
+        <TestimonialSlider />
+      </div>
+      <WhatsappButton />
+    </main>
   );
 }

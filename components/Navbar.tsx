@@ -1,79 +1,73 @@
 "use client";
-
-import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { default as MyButton } from "./MyButton";
-
-const navItems = [
-  { href: "/", label: "Inicio" },
-  { href: "/nosotros", label: "Sobre Nosotros" },
-  { href: "/galeria", label: "Galería" },
-  { href: "/habitaciones", label: "Habitaciones" },
-];
+import { GiHamburgerMenu } from "react-icons/gi";
+import { MdClose } from "react-icons/md";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
-  return (
-    <nav className="fixed top-0 w-full bg-white backdrop-blur-sm border-b border-dark/10 z-50">
-      {/* Container */}
-      <div className="container mx-auto flex items-center justify-between h-20 p-2 font-secondary">
-        {/* Logo */}
-        <Link href="/" className="overflow-hidden h-full relative w-32">
-          <Image src={"/logo.webp"} alt="logo" fill className="object-cover" />
-        </Link>
+  const navItems = [
+    { href: "/", label: "Inicio" },
+    { href: "/nosotros", label: "Nosotros" },
+    { href: "/galeria", label: "Galería" },
+    { href: "/habitaciones", label: "Habitaciones" },
+    { href: "/reservas", label: "Reservas" },
+    { href: "/contacto", label: "Contacto" },
+  ];
 
-        {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-10 font-semibold">
+  return (
+    <nav className="absolute z-20 w-full bg-transparent">
+      {/* Navbar desktop */}
+      <div className="items-center justify-center hidden h-40 gap-16 text-2xl font-medium text-white md:flex">
+        {navItems.slice(0, 3).map((item) => (
+          <Link key={item.href} href={item.href}>
+            {item.label}
+          </Link>
+        ))}
+        <Link href={"/"}>
+          <Image alt="logo" src={"/logo-white.webp"} height={120} width={120} />
+        </Link>
+        {navItems.slice(3).map((item) => (
+          <Link key={item.href} href={item.href}>
+            {item.label}
+          </Link>
+        ))}
+      </div>
+
+      {/* Navbar mobile */}
+      <div className="relative z-30 flex items-center justify-between px-6 py-4 md:hidden">
+        <Link href={"/"}>
+          <Image alt="logo" src={"/logo-white.webp"} height={60} width={60} />
+        </Link>
+        <button
+          onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
+          className="relative z-40" // <--- z-index alto para botón
+        >
+          {isOpen ? (
+            <MdClose className="text-4xl text-primary" />
+          ) : (
+            <GiHamburgerMenu className="text-3xl text-primary" />
+          )}
+        </button>
+      </div>
+
+      {/* Menú desplegable */}
+      {isOpen && (
+        <div className="fixed top-0 left-0 z-20 flex flex-col items-center justify-center w-full h-screen gap-8 text-2xl text-white md:hidden bg-dark">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-dark/70 hover:text-primary transition-colors duration-200 text-lg"
+              onClick={() => setIsOpen(false)}
             >
               {item.label}
             </Link>
           ))}
-          <MyButton variant="outline">
-            <Link href={"/reservas"}>Reservar Ahora</Link>
-          </MyButton>
         </div>
-
-        {/* Mobile Navigation */}
-        <div className="md:hidden">
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
-            className="text-dark/80 hover:text-primary focus:outline-none"
-          >
-            {isOpen ? <X size={36} /> : <Menu size={36} />}
-          </button>
-        </div>
-        {/* Mobile Menu Overlay */}
-        {isOpen && (
-          <div className="md:hidden absolute top-0 left-0 w-full h-dvh bg-white -z-10 flex flex-col gap-10 items-center justify-center">
-            {navItems.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setIsOpen(false)} // Cierra el menú al hacer clic
-                className="text-dark/80 font-semibold text-3xl"
-              >
-                {item.label}
-              </Link>
-            ))}
-            <MyButton
-              href="/reservas"
-              size="lg"
-              onClick={() => setIsOpen(false)}
-            >
-              Reservar Ahora
-            </MyButton>
-          </div>
-        )}
-      </div>
+      )}
     </nav>
   );
 };

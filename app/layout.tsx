@@ -1,96 +1,66 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import type { Metadata } from "next";
-import { Merienda, Mulish, Nunito } from "next/font/google";
+import { Poppins } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const mulish = Mulish({
-  variable: "--font-mulish",
-  weight: ["400", "600", "700"],
-  subsets: ["latin", "latin-ext"],
-  display: "swap",
-  preload: true,
-});
-
-const nunito = Nunito({
-  variable: "--font-nunito",
-  weight: ["400", "600", "700"],
-  subsets: ["latin", "latin-ext"],
+const poppins = Poppins({
+  variable: "--font-primary",
+  weight: ["400", "600"],
+  subsets: ["latin"],
   display: "swap",
 });
 
-const merienda = Merienda({
-  variable: "--font-merienda",
-  weight: ["400", "600", "700"],
-  subsets: ["latin", "latin-ext"],
+const restora = localFont({
+  src: "../public/Restora.woff2",
+  variable: "--font-title",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.hotelpanamericanotermal.com"),
   title: {
-    default: "Grand Hotel Panamericano | Hotel 4 Estrellas en Termas",
-    template: "%s | Grand Hotel Panamericano",
+    default: "Hotel Panamericano | Hotel 3 Estrellas en Termas",
+    template: "%s | Hotel Panamericano",
   },
   description:
-    "Grand Hotel panamericano, un hotel 4 estrellas en Termas, ideal para disfrutar de confort y elegancia. Habitaciones modernas, restaurante gourmet, spa y ubicación privilegiada cerca de los principales atractivos. Reserva online y viví una estadía inolvidable.",
+    "Hotel Panamericano, un hotel 3 estrellas en Termas, ideal para disfrutar de confort y elegancia. Habitaciones modernas, restaurante gourmet, spa y ubicación privilegiada cerca de los principales atractivos. Reserva online y viví una estadía inolvidable.",
   keywords: [
     "hotel en Termas",
-    "Grand Hotel Panamericano",
-    "hotel 4 estrellas",
+    "Hotel Panamericano",
+    "hotel 3 estrellas",
     "habitaciones de lujo",
     "reserva de hotel",
     "hotel céntrico Termas",
     "spa y restaurante hotel",
   ],
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
   openGraph: {
     type: "website",
     url: "https://www.hotelpanamericanotermal.com",
-    title: "Grand Hotel panamericano | Hotel 4 Estrellas en Termas",
+    title: "Hotel Panamericano | Hotel 3 Estrellas en Termas",
     description:
-      "Descubre el Grand Hotel panamericano en Termas. Habitaciones elegantes, spa, restaurante gourmet y la mejor ubicación para tu estadía.",
-    siteName: "Grand Hotel Panamericano",
+      "Descubre el Hotel Panamericano en Termas. Habitaciones elegantes, spa, restaurante gourmet y la mejor ubicación para tu estadía.",
     images: [
       {
         url: "/portada.webp",
         width: 1200,
         height: 630,
-        alt: "Grand Hotel Panamericano - Fachada y entrada principal",
-        type: "image/webp",
+        alt: "Hotel Panamericano - Fachada y entrada principal",
       },
     ],
+    siteName: "Hotel Panamericano",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Grand Hotel Panamericano | Hotel 4 Estrellas en Termas",
+    title: "Hotel Panamericano | Hotel 3 Estrellas en Termas",
     description:
-      "Elegancia, confort y ubicación privilegiada en Termas. Reservá ahora tu estadía en el Grand Hotel Panamericano.",
+      "Elegancia, confort y ubicación privilegiada en Termas. Reservá ahora tu estadía en el Hotel Panamericano.",
     images: ["/portada.webp"],
   },
   alternates: {
     canonical: "https://www.hotelpanamericanotermal.com",
   },
-  authors: [
-    {
-      name: "Grand Hotel Panamericano",
-      url: "https://www.hotelpanamericanotermal.com",
-    },
-    {
-      name: "Abel Acuña – Freelancer Frontend",
-      url: "https://ronin-webdesign.vercel.app/",
-    },
-  ],
 };
 
 export default function RootLayout({
@@ -100,12 +70,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      <body
-        className={`${mulish.variable} ${merienda.variable} ${nunito.variable} antialiased min-h-screen bg-white overflow-x-hidden`}
-      >
+      <body className={`${poppins.variable} ${restora.variable} antialiased`}>
         <Navbar />
         {children}
         <Footer />
+        <script
+          defer
+          src="https://unpkg.com/tailwindcss-intersect@2.x.x/dist/observer.min.js"
+        ></script>
       </body>
     </html>
   );

@@ -1,29 +1,23 @@
 import PagesHero from "@/components/PagesHero";
-import GalleryGrid from "./components/GalleryGrid";
+import GalleryImages from "./components/GalleryImages";
+import WhatsappButton from "@/components/WhatsappButton";
 
 export default function GalleryPage() {
   return (
-    <div className="flex flex-col">
-      {/* Hero Section */}
-      <PagesHero bgUrl="/lobby-6.webp" />
-      {/* Gallery Section */}
-      <section className="px-4 pt-20 pb-40 md:px-6 bg-light">
-        <div className="container mx-auto">
-          <div className="flex flex-col items-center gap-5 mb-20 text-center">
-            <h2 className="text-5xl md:text-6xl font-title">Nuestra Galería</h2>
-            <h4 className="text-lg font-semibold md:text-xl text-primary font-secondary">
-              Cada rincón cuenta su historia
-            </h4>
-            <p className="max-w-3xl mt-5 md:text-lg text-dark/60">
-              Sumergite en nuestra galería y recorré los espacios del Hotel
-              Principado: habitaciones, piletas, restaurante y áreas de relax.
-              Las fotos reflejan la calidez, elegancia y experiencias únicas que
-              te esperan en Termas de Río Hondo
-            </p>
-          </div>
-          <GalleryGrid />
-        </div>
-      </section>
-    </div>
+    <main>
+      <PagesHero bgUrl="/resto-6.webp" />
+      <div className="container flex flex-col items-center justify-center min-h-screen gap-10 mx-auto md:my-20 py-20">
+        <h2 className="text-4xl md:text-5xl font-bold text-primary font-title text-shadow-sm text-shadow-dark/30 text-center md:text-left">
+          Descubrí cada rincón de nuestro hotel
+        </h2>
+        <p className="text-center text-gray-700 max-w-2xl md:mb-10 text-lg">
+          Descubre las instalaciones y servicios que ofrecemos en nuestro hotel.
+          Desde habitaciones cómodas hasta áreas recreativas, tenemos todo lo
+          que necesitas para una estancia inolvidable.
+        </p>
+        <GalleryImages />
+      </div>
+      <WhatsappButton />
+    </main>
   );
 }
